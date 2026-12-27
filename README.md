@@ -39,14 +39,8 @@
   <a href="https://huggingface.co/lei-qi-233/MicroG-4M-models">
     <img src="https://img.shields.io/badge/Hugging%20Face-Models-yellow?logo=huggingface" alt="Hugging Face Models"/>
   </a>
-  <a href="./code/CODE.md">
-    <img src="https://img.shields.io/badge/GitHub-CODE.md-28C840?logo=github" alt="CODE.md"/>
-  </a>
   <a href="./benchmark/BENCHMARK.md">
     <img src="https://img.shields.io/badge/GitHub-BENCHMARK.md-1E90FF?logo=github" alt="BENCHMARK.md"/>
-  </a>
-  <a href="./statistics/STATISTICS.md">
-    <img src="https://img.shields.io/badge/GitHub-STATISTICS.md-violet?logo=github" alt="STATISTICS.md"/>
   </a>
 </p>
 

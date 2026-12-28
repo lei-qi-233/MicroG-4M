@@ -18,6 +18,6 @@ ava
 |_ annotations
 ```
 
-The entire ava folder and configs yaml file be download on our [MicroG-HAR-train-ready](https://huggingface.co/datasets/LEI-QI-233/MicroG-HAR-train-ready) Hugging Face repository.
+The ava folder (without the video frames) and the config yaml files can be downloaded from our [MicroG-HAR-train-ready](https://huggingface.co/datasets/lei-qi-233/MicroG-HAR-train-ready) Hugging Face repository. To generate the frames, see [frames.md](https://huggingface.co/datasets/lei-qi-233/MicroG-HAR-train-ready/blob/main/ava/frames/frames.md).
 
 Please check the details from [DATASET.md](../SlowFast/slowfast/datasets/DATASET.md) of PySlowFast.

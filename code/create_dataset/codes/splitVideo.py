@@ -92,7 +92,7 @@ def split_video_into_segments(video_path, output_dir):
                 f='segment',
                 reset_timestamps='1',
                 segment_time=segment_time,
-                segment_time_delta=0.01,
+                segment_time_delta=0.07,
                 force_key_frames=f"expr:gte(t,n_forced*{segment_time})",
                 vcodec='libx264',
                 r=30,

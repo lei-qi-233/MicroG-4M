@@ -43,7 +43,7 @@ git clone --recursive https://github.com/pytorch/pytorch
 Clone our repository
 
 ```
-git clone https://github.com/LEI-QI-233/HAR-in-Space
+git clone https://github.com/lei-qi-233/MicroG-4M
 ```
 
 Add this repository to $PYTHONPATH.
@@ -55,19 +55,19 @@ export PYTHONPATH=/path/to/SlowFast/slowfast:$PYTHONPATH
 
 After having the above dependencies, run:
 ```
-cd SlowFast
+cd MicroG-4M/code/PySlowFast_for_HAR/SlowFast
 python setup.py build develop
 ```
 
 or
 
 ```
-cd SlowFast
+cd MicroG-4M/code/PySlowFast_for_HAR/SlowFast
 pip install -e .
 ```
 
 Now the installation is finished, run the pipeline with:
 ```
-python tools/run_net.py --cfg configs/HAR/C2D_8x8_R50.yaml
+python tools/run_net.py --cfg configs/AVA/HAR/SLOW.yaml
 ```
 Note: our config file can also be download from [here](https://huggingface.co/datasets/LEI-QI-233/MicroG-HAR-train-ready)

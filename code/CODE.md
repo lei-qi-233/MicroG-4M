@@ -4,7 +4,11 @@ The [code](./) folder contains all relevant code for the MicroG-4M dataset. Belo
 
 ## [create_dataset](create_dataset)
 
-The code in this folder includes all the code we created this dataset and for HAR task.
+This folder contains the code we used to create the dataset for the HAR task. Run the scripts from the `codes` folder:
+
+- `splitVideo.py` cuts the videos in `create_dataset/original_videos` into 3-second clips and writes them to `create_dataset/processed_videos`. **If you only want to rebuild the clips or frames of MicroG-4M, this is the only script you need from this folder.** See [frames.md](https://huggingface.co/datasets/lei-qi-233/MicroG-HAR-train-ready/blob/main/ava/frames/frames.md) for the full instructions.
+- `pipeline.py` runs all steps for creating a new dataset: `splitVideo.py`, then `filter.py` (deletes clips with too few persons or with scene changes), then `trackPerson.py` (generates the bounding boxes). The filter may delete clips that belong to MicroG-4M, so do not use it to rebuild the dataset.
+- `runPipeline.py` is a menu for running `pipeline.py` in the background.
 
 ## [convert2ava](convert2ava)
 
@@ -25,7 +29,7 @@ In order to use the PySlowFast library for training and evaluation, we converted
 
 - The core change replaces timestamp-in-seconds inputs with frame stamps.
 
-- Information of Pyslowfast, such as installation and input format, please check [README](./PySlowFast_for_HAR/SlowFast/README.md) file of PySlowFast itself.
+- For installation, see [INSTALL.md](./PySlowFast_for_HAR/SlowFast/INSTALL.md). For the input data, see [DATASET.md](./PySlowFast_for_HAR/SlowFast/slowfast/datasets/DATASET.md).
 
 ## [statistic_code](statistic_code)
 

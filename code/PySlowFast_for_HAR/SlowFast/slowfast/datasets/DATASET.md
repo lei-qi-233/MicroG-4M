@@ -32,7 +32,7 @@ git clone https://huggingface.co/datasets/LEI-QI-233/MicroG-HAR-train-ready
 ```
 cd MicroG-HAR-train-ready/ava
 ```
-3. unzip the frame_list.zip file
+3. The video frames are not included. Generate them and check the result as described in [frames.md](https://huggingface.co/datasets/lei-qi-233/MicroG-HAR-train-ready/blob/main/ava/frames/frames.md).
 
 4. then you have this folder finished as your input directory:
 ```

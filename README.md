@@ -109,6 +109,7 @@ Baseline evaluations using state-of-the-art models (e.g., SlowFast, X3D, InternV
 | Resource | Description |
 |---|---|
 | [Dataset](https://huggingface.co/datasets/lei-qi-233/MicroG-4M) | Annotations, label maps, and QA/caption files (source videos not included) |
+| [HAR data split](https://huggingface.co/datasets/lei-qi-233/MicroG-HAR-train-ready) | Original training, validation, and test split for reproducing the paper, ready for PySlowFast (video frames not included) |
 | [Models](https://huggingface.co/lei-qi-233/MicroG-4M-models) | Fine-tuned action recognition models and detailed output data |
 | [Code](./code/CODE.md) | Dataset creation, format conversion, training, and evaluation |
 | [Benchmark](./benchmark/BENCHMARK.md) | Results of all baseline models and evaluation details |

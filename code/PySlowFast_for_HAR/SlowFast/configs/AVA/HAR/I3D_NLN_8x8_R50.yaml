@@ -86,9 +86,9 @@ MODEL:
   NUM_CLASSES: 50
   ARCH: i3d
   MODEL_NAME: ResNet
-  LOSS_FUNC: bce
+  LOSS_FUNC: bce_logit
   DROPOUT_RATE: 0.5
-  HEAD_ACT: sigmoid
+  HEAD_ACT: none
 DATA_LOADER:
   NUM_WORKERS: 8
   PIN_MEMORY: True

@@ -4,9 +4,9 @@ This document presents detailed benchmark information for MicroG-4M.
 
 ## Dataset files for fine-tuning and evaluation
 
-In order to use the PySlowFast for training and evaluation HAR tass, we converted our dataset into a format almost compatible with the AVA dataset, sothat we can use [PySlowFast_for_HAR](../code/PySlowFast_for_HAR/) to train and evaluate.
+In order to use the PySlowFast for training and evaluation of HAR tasks, we converted our dataset into a format almost compatible with the AVA dataset, so that we can use [PySlowFast_for_HAR](../code/PySlowFast_for_HAR/) to train and evaluate.
 
-The converted dataset files are hosted on [MicroG-HAR-train-ready](https://huggingface.co/datasets/LEI-QI-233/MicroG-HAR-train-ready) dataset repository on Hugging Face. where you can view metadata and download the annotations and frame lists (the video frames are not included). For detailed information and specifications, please refer to this [README](https://huggingface.co/datasets/LEI-QI-233/MicroG-HAR-train-ready/blob/main/README.md) file.
+The converted dataset files are hosted on [MicroG-HAR-train-ready](https://huggingface.co/datasets/LEI-QI-233/MicroG-HAR-train-ready) dataset repository on Hugging Face, where you can view metadata and download the annotations and frame lists (the video frames are not included). For detailed information and specifications, please refer to this [README](https://huggingface.co/datasets/LEI-QI-233/MicroG-HAR-train-ready/blob/main/README.md) file.
 
 The [MicroG-HAR-train-ready](https://huggingface.co/datasets/LEI-QI-233/MicroG-HAR-train-ready) repository provides a convenient and fast way to train and evaluate our dataset and model using the [PySlowFast_for_HAR](../code/PySlowFast_for_HAR/) code. Alternatively, you can use the original dataset and convert it into any format you need.
 
@@ -39,11 +39,11 @@ For the baselines we used, please refer to [Model ZOO](https://github.com/facebo
 
 
 **Note:** 
-- All models has been pretrained on Kinetics400 dataset and continually trained on MicroG-4M. 
+- All models have been pretrained on Kinetics400 dataset and continually trained on MicroG-4M. 
 - `TC` denotes the temporal configuration (frame length × sampling rate). 
 - `#Params` indicates the number of parameters (in millions, M).
 
-#### As a comparison:: Zero-shot performance on MicroG-4M test set for models pretrained on Kinetics and fine-tuned on AVA
+#### As a comparison: Zero-shot performance on MicroG-4M test set for models pretrained on Kinetics and fine-tuned on AVA
 
 | Arch     | TC   | Backbone | Pretraining  | Fine-tuning | mAP (%) | F1-score (%) | Recall (%) | AUROC (%) |
 | -------- | ---- | -------- | ------------ | ----------- | ------- | ------------ | ---------- | --------- |
@@ -105,7 +105,7 @@ For the baselines we used, please refer to [Model ZOO](https://github.com/facebo
 
 ## Further Statistics and Evaluation Data
 
-More statistics and evaluation infomation are available in [benchmark_statistics](../statistics/benchmark_statistics/) folder.
+More statistics and evaluation information are available in [benchmark_statistics](../statistics/benchmark_statistics/) folder.
 
 Please refer to [STATISTICS.md](../statistics/STATISTICS.md).
 
@@ -117,7 +117,7 @@ This folder contains the raw data of each validated epoch and tested epoch gener
 - Log file of running the PySlowFast Program
 - Evaluation metrics
 - Per-class AP
-- Detections recults
+- Detection results
 
 Check [benchmark_statistics](../statistics/benchmark_statistics/) folder for summarized data from CSVs here.
 

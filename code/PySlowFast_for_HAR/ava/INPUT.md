@@ -1,5 +1,5 @@
 # Input format
-for training the MicroG-4M on our modified PySlowFast codes by convert our dataset to an ava-like format
+for training on MicroG-4M with our modified PySlowFast code by converting our dataset to an AVA-like format
 
 ## Structure
 

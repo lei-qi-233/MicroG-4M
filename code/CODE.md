@@ -6,7 +6,7 @@ The [code](./) folder contains all relevant code for the MicroG-4M dataset. Belo
 
 This folder contains the code we used to create the dataset for the HAR task. Run the scripts from the `codes` folder:
 
-- `splitVideo.py` cuts the videos in `create_dataset/original_videos` into 3-second clips and writes them to `create_dataset/processed_videos`. **If you only want to rebuild the clips or frames of MicroG-4M, this is the only script you need from this folder.** See [frames.md](https://huggingface.co/datasets/lei-qi-233/MicroG-HAR-train-ready/blob/main/ava/frames/frames.md) for the full instructions.
+- `splitVideo.py` cuts the videos in `create_dataset/original_videos` into 3-second clips and writes them to `create_dataset/processed_videos`. **If you only want to rebuild the frames of MicroG-4M, use `make_frames.py` in our Hugging Face repository instead.** It does everything in one step, see [frames.md](https://huggingface.co/datasets/lei-qi-233/MicroG-HAR-train-ready/blob/main/ava/frames/frames.md). If you need the video clips, `splitVideo.py` is the only script you need from this folder.
 - `pipeline.py` runs all steps for creating a new dataset: `splitVideo.py`, then `filter.py` (deletes clips with too few persons or with scene changes), then `trackPerson.py` (generates the bounding boxes). The filter may delete clips that belong to MicroG-4M, so do not use it to rebuild the dataset.
 - `runPipeline.py` is a menu for running `pipeline.py` in the background.
 

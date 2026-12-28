@@ -18,7 +18,7 @@ def run_with_nohup():
             terminate_pid()
     
     # Command to start the process and redirect output to pipeline.log
-    command = "nohup python3 main.py > ../logs/pipeline.log 2>&1 & echo $!"
+    command = "nohup python3 pipeline.py > ../logs/pipeline.log 2>&1 & echo $!"
     result = subprocess.run(command, shell=True, capture_output=True, text=True)
     
     # Get and save the PID if it's valid
@@ -26,9 +26,9 @@ def run_with_nohup():
     if pid.isdigit():
         with open("../docs/main_pid.txt", "w") as pid_file:
             pid_file.write(pid)
-        print(f"main.py has started with nohup, PID: {pid}, saved to ../docs/main_pid.txt")
+        print(f"pipeline.py has started with nohup, PID: {pid}, saved to ../docs/main_pid.txt")
     else:
-        print("Failed to start, unable to retrieve process PID. Please check if main.py is running properly.")
+        print("Failed to start, unable to retrieve process PID. Please check if pipeline.py is running properly.")
 
 def check_pid_status(print_message=True, show_log=True):
     log_file_path = "../logs/pipeline.log"
@@ -73,7 +73,7 @@ def check_pid_status(print_message=True, show_log=True):
                 return False  # Process not found
         else:
             if print_message:
-                print("No valid PID found in main_pid.txt. Please run main.py first.")
+                print("No valid PID found in main_pid.txt. Please run pipeline.py first.")
             return False  # No valid PID
     
     except FileNotFoundError:
@@ -109,7 +109,7 @@ def terminate_pid():
 def main():
     while True:
         print("\nPlease select an option:")
-        print("1. Start main.py and save PID")
+        print("1. Start pipeline.py and save PID")
         print("2. Check process status and display latest log output")
         print("3. Terminate process")
         print("4. Exit")

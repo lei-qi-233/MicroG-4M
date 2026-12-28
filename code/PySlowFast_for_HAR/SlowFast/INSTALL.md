@@ -66,7 +66,7 @@ cd MicroG-4M/code/PySlowFast_for_HAR/SlowFast
 pip install -e .
 ```
 
-Now the installation is finished, run the pipeline with:
+Now the installation is finished. Prepare the data following [DATASET.md](slowfast/datasets/DATASET.md) and change the paths in the config file to your own. Then run the pipeline with:
 ```
 python tools/run_net.py --cfg configs/AVA/HAR/SLOW.yaml
 ```

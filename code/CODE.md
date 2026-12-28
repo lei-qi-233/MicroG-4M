@@ -8,11 +8,11 @@ The code in this folder includes all the code we created this dataset and for HA
 
 ## [convert2ava](convert2ava)
 
-In order to use the PySlowFast library for training and evaluation, we converted our dataset into a format almost compatible with the AVA dataset, sothat we can use [PySlowFast_for_HAR](PySlowFast_for_HAR) to train and evaluate. This folder contains the code required for the conversion.
+In order to use the PySlowFast library for training and evaluation, we converted our dataset into a format almost compatible with the AVA dataset, so that we can use [PySlowFast_for_HAR](PySlowFast_for_HAR) to train and evaluate. This folder contains the code required for the conversion.
 
-- [csv2ava](convert2ava/csv2ava/) converts a CSV file into an AVA-style CSV. The only difference is that we replace the original AVA dataset’s `key-timestamp` header with our `key-frame-stamp`.
+- [csv2ava](convert2ava/csv2ava/) converts a CSV file into an AVA-style CSV. The only difference is that we replace the original AVA column `middle_frame_timestamp` with `frame_stamp`, which stores the index of the key frame.
 
-- [video2ava](convert2ava/video2ava/) conterts the videos to pictures to suit the input format of [PySlowFast_for_HAR](PySlowFast_for_HAR).
+- [video2ava](convert2ava/video2ava/) converts the videos to pictures to suit the input format of [PySlowFast_for_HAR](PySlowFast_for_HAR).
 
 
 ## [PySlowFast_for_HAR](PySlowFast_for_HAR)
